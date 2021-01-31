@@ -1,6 +1,9 @@
 # Boot sequence
 The boot sequence is the process the framework goes through before handling control over to the user.
 
+## Hardware setup
+During the boot sequence, many hardware capabilities are enabled. These include the Floating Point Unit (FPU) and Data and Instruction Caches. 
+
 ## System frequencies
 Once the boot sequence ends, the Reset and Clock Control (RCC) is configured for high speed operation. The system clock is left at the maximum allowed speed compatible with the 48 MHz clock needed for the USB interface. The boot speed of each peripheral is listed in the Core configuration page.
 
